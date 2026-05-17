@@ -1,0 +1,1 @@
+console.log("Diaz Coffee House Website Ready!");

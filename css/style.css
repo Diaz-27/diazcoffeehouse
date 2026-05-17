@@ -1,0 +1,123 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f8f5f2;
+    color: #333;
+}
+
+/* Navbar */
+.navbar{
+    background: #3E2723 !important;
+}
+
+.navbar-brand{
+    font-weight: bold;
+    font-size: 28px;
+}
+
+/* Hero */
+.hero{
+    background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url('../img/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 180px 0;
+    color: white;
+    text-align: center;
+}
+
+.hero h1{
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.hero p{
+    font-size: 20px;
+}
+
+/* Section */
+.section-title{
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: bold;
+    color: #3E2723;
+}
+
+/* Card */
+.card{
+    border: none;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+/* Gallery */
+.gallery img{
+    width: 100%;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.gallery img:hover{
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer{
+    background: #3E2723;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* Mahasiswa Identity */
+.profile-box{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: white;
+    padding: 10px 15px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,.2);
+    display: flex;
+    align-items: center;
+    z-index: 999;
+}
+
+.profile-box img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.profile-box h6{
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.profile-box p{
+    margin: 0;
+    font-size: 12px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .hero h1{
+        font-size: 35px;
+    }
+
+    .hero p{
+        font-size: 16px;
+    }
+
+    .profile-box{
+        width: 220px;
+    }
+}

@@ -1,0 +1,66 @@
+/* Pengaturan Umum */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Navigasi */
+.navbar-brand span {
+    letter-spacing: 1px;
+}
+.nav-link:hover {
+    color: #ffc107 !important;
+    transition: 0.3s;
+}
+
+/* Animasi Fade In Ringan */
+.animate-fade {
+    animation: fadeIn 1.5s ease-in-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* CARD EFFECT */
+.shadow-sm:hover {
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* STICKY IDENTITAS MAHASISWA (Pojok Kanan Bawah) */
+.student-identity-sticky {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999; /* Memastikan selalu berada di paling atas konten lain */
+    opacity: 0.95;
+    transition: opacity 0.3s ease;
+}
+
+.student-identity-sticky:hover {
+    opacity: 1;
+}
+
+/* Responsivitas untuk Layar HP Kecil agar tidak menutupi layar */
+@media (max-width: 576px) {
+    .student-identity-sticky {
+        bottom: 10px;
+        right: 10px;
+        padding: 6px !important;
+    }
+    .student-identity-sticky img {
+        width: 40px !important;
+        height: 40px !important;
+    }
+    .student-identity-sticky .fw-bold {
+        font-size: 11px !important;
+    }
+    .student-identity-sticky .text-white-50 {
+        font-size: 9px !important;
+    }
+}
